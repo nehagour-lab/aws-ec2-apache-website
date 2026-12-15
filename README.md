@@ -40,7 +40,7 @@ The project uses the following architecture:
 
 ### Architecture Diagram
 
-![AWS EC2 Apache Architecture](docs/screenshots/vpc-and-subnet.png)
+![AWS EC2 Apache Architecture](docs/screenshots/vpc-subnet.png)
 
 ## AWS Services Used
 

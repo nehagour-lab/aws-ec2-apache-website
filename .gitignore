@@ -1,0 +1,29 @@
+# AWS credentials and private keys
+*.pem
+*.ppk
+.aws/
+credentials
+config
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Terraform state and sensitive variable files
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+.terraform/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/

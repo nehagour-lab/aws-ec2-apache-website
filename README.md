@@ -160,11 +160,11 @@ The website became accessible through the EC2 instance's public IPv4 address.
 
 ### VPC and Subnet
 
-![VPC and Subnet](docs/screenshots/vpc-and-subnet.png)
+![VPC and Subnet](docs/screenshots/vpc-subnet.png)
 
 ### Route Table
 
-![Route Table](docs/screenshots/route-table.png)
+![Route Table](docs/screenshots/routetable.png)
 
 ### Security Group
 
@@ -172,7 +172,7 @@ The website became accessible through the EC2 instance's public IPv4 address.
 
 ### EC2 Instance
 
-![EC2 Instance](docs/screenshots/ec2-instance.png)
+![EC2 Instance](docs/screenshots/ec2-configuration.png)
 
 ### Website Running in Browser
 
@@ -293,9 +293,9 @@ aws-ec2-apache-website/
 │   ├── troubleshooting.md
 │   └── screenshots/
 │       ├── vpc-and-subnet.png
-│       ├── route-table.png
+│       ├── routetable.png
 │       ├── security-group.png
-│       ├── ec2-instance.png
+│       ├── ec2-configuration.png
 │       └── website-in-browser.png
 │
 └── scripts/
